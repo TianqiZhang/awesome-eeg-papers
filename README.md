@@ -2,7 +2,7 @@
 
 面向 EEG 基础模型、脑电表征学习和相关评测方法的公开文献清单。涵盖自监督、多模态、通用模型迁移、评测与数据资源。各条目链接到原始论文或作者公开页面；简介只概括公开工作，不构成模型排名。部分工作为预印本，按原文版本及各自评测协议理解。
 
-**更新：2026-12-25 · 96 条文献**
+**更新：2026-12-26 · 98 条文献**
 
 ## 目录
 
@@ -29,9 +29,10 @@
 | [EEG2Rep](https://arxiv.org/abs/2402.17772) | 2024 | 信息性掩码与潜空间预测；不只是波形重建。 |  |
 | [CBraMod](https://arxiv.org/abs/2412.07236) | 2025 | 交叉时空注意力；清洗、从头、冻结和全量微调对照。 | [代码](https://github.com/wjq-learning/CBraMod) |
 | [DIVER-0](https://arxiv.org/abs/2507.14141) | 2025 | 通道置换等变编码器；全时空注意力并非所有任务领先。 |  |
-| [DIVER-1](https://arxiv.org/abs/2512.19097) | 2025/26 | v1 含头皮 EEG、训练长度与时空 register；v3 聚焦 iEEG，分版本引用。 |  |
+| [DIVER-1 v1](https://arxiv.org/abs/2512.19097v1) / [v3](https://arxiv.org/abs/2512.19097v3) | 2025/26 | v1 含头皮 EEG、训练长度与时空 register；v3 聚焦 iEEG，分版本引用。 |  |
 | [SingLEM](https://arxiv.org/abs/2509.17920v3) | 2025/26 | 逐导联预训练、下游拼接；区分 68 来源评测与 71 来源通用权重。 |  |
 | [REVE](https://arxiv.org/abs/2510.21585) | 2025 | 连续空间和时间位置编码，异构布局。 | [项目](https://brain-bzh.github.io/reve/) |
+| [EPI-250K / EPI-300K](https://arxiv.org/abs/2612.38557v1) | 2026 | 单中心临床预训练；分区均值训练、逐导联冻结适配，比较合成事件与真实过采样。 | [代码](https://github.com/Swiss-Epilepsy-Center/epi-300k) |
 | [HEAR](https://arxiv.org/html/2510.12515v1) | 2025 | 电极字典与坐标引导注意力；跨布局零样本（任务微调后）。 |  |
 | [ZUNA](https://arxiv.org/abs/2602.18478) | 2026 | 坐标条件扩散自编码器；跨布局通道插补不是实测信号。 |  |
 | [LUNA](https://arxiv.org/abs/2510.22257) | 2025 | 拓扑无关的高效模型；可变通道。 |  |
@@ -99,6 +100,7 @@
 |---|---|---|---|
 | [Promises & Perils of EEG Foundation Models: On the Role of Pretraining](https://arxiv.org/html/2611.37346v1) | 2026 | 对照随机权重、经典特征、频谱替代信号及监督目标；诊断预训练目标与下游任务错配。 |  |
 | [An Empirical Comparison of Pretraining Objectives](https://arxiv.org/html/2612.04233v1) | 2026 | 共享 VQ 与骨干的预训练目标实证比较，包含等算力与中间层分析。 |  |
+| [What masking geometry works best for EEG foundation models?](https://arxiv.org/abs/2609.33487v1) | 2026 | 对比 MAE 与 JEPA 的 58 个时空掩码组合；冻结评测揭示几何与比例交互及位置偏置。 | [项目](https://pierregtch.github.io/eeg-fm-masking/) |
 | [SpecBraM](https://arxiv.org/html/2610.07484v1) | 2026 | 固定窄带功率 vs 同架构波形重建；睡眠少标签收益和警觉回归反例。 |  |
 | [Controlled Evaluation of EEG Foundation Models](https://arxiv.org/abs/2610.32067) | 2026 | 随机初始化、频带功率及验证集选择的 probe。 |  |
 | [What Do EEG Foundation Models Capture from Human Brain Signals?](https://arxiv.org/abs/2605.11410) | 2026 | 比较手工特征可读性、线性擦除后的下游变化和随机编码器对照；擦除不是生理因果。 |  |
