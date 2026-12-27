@@ -2,7 +2,7 @@
 
 面向 EEG 基础模型、脑电表征学习和相关评测方法的公开文献清单。涵盖自监督、多模态、通用模型迁移、评测与数据资源。各条目链接到原始论文或作者公开页面；简介只概括公开工作，不构成模型排名。部分工作为预印本，按原文版本及各自评测协议理解。
 
-**更新：2026-12-26 · 98 条文献**
+**更新：2026-12-27 · 100 条文献**
 
 ## 目录
 
@@ -26,7 +26,7 @@
 | [CodeBrain](https://arxiv.org/abs/2506.09110) | 2025/26 | 时频双词表与多尺度状态空间骨干。 |  |
 | [EEGPT](https://proceedings.neurips.cc/paper_files/paper/2024/hash/4540d267eeec4e5dbd9dae9448f0b739-Abstract-Conference.html) | 2024 | 掩码潜表征对齐与波形重建；冻结读出含任务适配。 |  |
 | [BrainGPT（旧名 EEGPT）](https://arxiv.org/abs/2410.19779) | 2024/25 | 单电极自回归预训练与监督共享图；区别于 NeurIPS 的 EEGPT。 |  |
-| [EEG2Rep](https://arxiv.org/abs/2402.17772) | 2024 | 信息性掩码与潜空间预测；不只是波形重建。 |  |
+| [EEG2Rep](https://arxiv.org/abs/2402.17772v2) | 2024 | 保留连续可见片段的掩码策略与潜空间预测。 | [代码](https://github.com/Navidfoumani/EEG2Rep) |
 | [CBraMod](https://arxiv.org/abs/2412.07236) | 2025 | 交叉时空注意力；清洗、从头、冻结和全量微调对照。 | [代码](https://github.com/wjq-learning/CBraMod) |
 | [DIVER-0](https://arxiv.org/abs/2507.14141) | 2025 | 通道置换等变编码器；全时空注意力并非所有任务领先。 |  |
 | [DIVER-1 v1](https://arxiv.org/abs/2512.19097v1) / [v3](https://arxiv.org/abs/2512.19097v3) | 2025/26 | v1 含头皮 EEG、训练长度与时空 register；v3 聚焦 iEEG，分版本引用。 |  |
@@ -35,13 +35,14 @@
 | [EPI-250K / EPI-300K](https://arxiv.org/abs/2612.38557v1) | 2026 | 单中心临床预训练；分区均值训练、逐导联冻结适配，比较合成事件与真实过采样。 | [代码](https://github.com/Swiss-Epilepsy-Center/epi-300k) |
 | [HEAR](https://arxiv.org/html/2510.12515v1) | 2025 | 电极字典与坐标引导注意力；跨布局零样本（任务微调后）。 |  |
 | [ZUNA](https://arxiv.org/abs/2602.18478) | 2026 | 坐标条件扩散自编码器；跨布局通道插补不是实测信号。 |  |
-| [LUNA](https://arxiv.org/abs/2510.22257) | 2025 | 拓扑无关的高效模型；可变通道。 |  |
+| [LUNA](https://arxiv.org/abs/2510.22257v1) | 2025 | 学习查询聚合不同导联，时间主干与导联数解耦。 | [代码](https://github.com/pulp-bio/biofoundation) |
+| [Uni-NTFM](https://arxiv.org/abs/2509.24222v2) | 2025/26 | 时频表征、拓扑编码与混合专家模型。 | [ICLR 2026](https://proceedings.iclr.cc/paper_files/paper/2026/hash/b16e55ac49f93d33a4b87747d5121b64-Abstract-Conference.html) |
 | [DeeperBrain](https://arxiv.org/abs/2601.06134) | 2026 | 体积传导先验与振荡/指数时基；其 NSP 指神经动力学统计预测，与 Neural State Prediction 不同。 |  |
 | [EEG-X](https://arxiv.org/abs/2511.08861) | 2025/26 | 设备无关及噪声鲁棒性；区分真实扰动与模拟扰动。 |  |
 | [CSBrain](https://arxiv.org/abs/2506.23075) | 2025 | 跨尺度时空 token 化和稀疏注意力。 |  |
 | [FoME](https://arxiv.org/abs/2409.12454) | 2024/26 | 混合头皮与颅内 EEG 预训练；分类及预测评测不等于隔离了联训净收益。 |  |
 | [BrainWave](https://arxiv.org/abs/2402.10251) | 2024 | 联合侵入与非侵入电信号；总时长不等于头皮 EEG 时长。 |  |
-| [Universal Brain Model (UBM)](https://github.com/facebookresearch/universal-brain/blob/main/paper/universal_brain_model.pdf) | 2026 | 五种神经信号共享骨干、直接 RVQ 目标；MEG/iEEG 联合增益显著，EEG 不显著。 | [代码](https://github.com/facebookresearch/universal-brain) |
+| [Universal Brain Model (UBM)](https://arxiv.org/abs/2612.34411v1) | 2026 | 五种神经信号共享骨干、直接 RVQ 目标；MEG/iEEG 联合增益显著，EEG 不显著。 | [代码](https://github.com/facebookresearch/universal-brain) |
 | [BrainOmni](https://proceedings.neurips.cc/paper_files/paper/2025/hash/3aef4a18c2646b9d11d9ab4d9bec72c8-Abstract-Conference.html) | 2025 | EEG/MEG 传感器感知的统一 token 化。 |  |
 
 ## 潜空间预测与自监督
@@ -72,6 +73,7 @@
 | [USEA](https://doi.org/10.1016/j.neunet.2026.109544) | 2026/27 | 同一骨干联合有标签语义对齐与无标签信号建模。 |  |
 | [LEGEND](https://papers.miccai.org/miccai-2026/0579-Paper3568.html) | 2026 | 语言指令对齐及潜变量流匹配去噪。 |  |
 | [CLEF](https://arxiv.org/abs/2605.10817v2) | 2026 | 整记录频谱重建、临床语义对齐；核对无 EEG 元数据基线及概念留出。 |  |
+| [PhysioOmni](https://arxiv.org/abs/2504.19596v3) | 2025/26 | 多种生理信号的共享与私有码本、缺模态适配。 | [代码](https://github.com/935963004/PhysioOmni) |
 | [M2S](https://doi.org/10.1609/AAAI.V39I2.32134) | 2025 | 配对无标签预训练与跨模态分类器迁移；被试内影片情绪实验。 |  |
 | [CMCRD](https://arxiv.org/abs/2504.09221) | 2025/26 | 有标签跨模态蒸馏、单模态推理与决策融合对照。 |  |
 | [GRACD](https://doi.org/10.1007/s44443-026-01477-w) | 2026 | EEG 教师蒸馏、分组眼动单独推理；消融拆分分组、蒸馏和门控。 |  |
