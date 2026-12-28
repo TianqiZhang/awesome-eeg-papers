@@ -2,7 +2,7 @@
 
 面向 EEG 基础模型、脑电表征学习和相关评测方法的公开文献清单。涵盖自监督、多模态、通用模型迁移、评测与数据资源。各条目链接到原始论文或作者公开页面；简介只概括公开工作，不构成模型排名。部分工作为预印本，按原文版本及各自评测协议理解。
 
-**更新：2026-12-27 · 100 条文献**
+**更新：2026-12-28 · 103 条文献**
 
 ## 目录
 
@@ -33,6 +33,7 @@
 | [SingLEM](https://arxiv.org/abs/2509.17920v3) | 2025/26 | 逐导联预训练、下游拼接；区分 68 来源评测与 71 来源通用权重。 |  |
 | [REVE](https://arxiv.org/abs/2510.21585) | 2025 | 连续空间和时间位置编码，异构布局。 | [项目](https://brain-bzh.github.io/reve/) |
 | [EPI-250K / EPI-300K](https://arxiv.org/abs/2612.38557v1) | 2026 | 单中心临床预训练；分区均值训练、逐导联冻结适配，比较合成事件与真实过采样。 | [代码](https://github.com/Swiss-Epilepsy-Center/epi-300k) |
+| [BioSerenity-H1](https://arxiv.org/abs/2612.37439v1) | 2026 | EEG 频谱重建与嵌入熵聚类、有效秩正则对照。 |  |
 | [HEAR](https://arxiv.org/html/2510.12515v1) | 2025 | 电极字典与坐标引导注意力；跨布局零样本（任务微调后）。 |  |
 | [ZUNA](https://arxiv.org/abs/2602.18478) | 2026 | 坐标条件扩散自编码器；跨布局通道插补不是实测信号。 |  |
 | [LUNA](https://arxiv.org/abs/2510.22257v1) | 2025 | 学习查询聚合不同导联，时间主干与导联数解耦。 | [代码](https://github.com/pulp-bio/biofoundation) |
@@ -65,6 +66,7 @@
 | [NeuroLM](https://arxiv.org/abs/2409.00101) | 2025 | EEG 量化与语言/多任务训练；区分编码器与语言解码器价值。 |  |
 | [EEG-Video-R1](https://arxiv.org/html/2611.38342v1) | 2026 | 多帧脑电可视化、视频语言模型任务监督与整记录定位。 |  |
 | [GVG](https://arxiv.org/abs/2605.18172v2) | 2026 | EEG 映射到原生视觉词表；区分真实刺激图、生成代理和分类证据。 |  |
+| [TRACE](https://arxiv.org/abs/2612.39051v1) | 2026 | EEG–图像检索与生成；时间粒度、对齐目标及条件路由对照。 | [代码](https://github.com/xmed-lab/TRACE) |
 | [CerebraGloss](https://openreview.net/pdf?id=Xi1jkajWi9) | 2026 | 临床 EEG 波形图进入 VLM；复用视觉先验，不等同于原始信号基模。 |  |
 | [EEG-CLIP](https://pmc.ncbi.nlm.nih.gov/articles/PMC12417489/) | 2025 | EEG 与临床文本对比学习；零样本语义对齐。 |  |
 | [LEAF](https://arxiv.org/abs/2509.24302v3) | 2025/26 | 指令条件化与文本类别原型；区分原型推理和专属头微调。 | [项目](https://leaf-bci.github.io/) |
@@ -132,6 +134,7 @@
 | 论文 / 工作 | 年份 | 简介 | 资源 |
 |---|---|---|---|
 | [ERP CORE](https://doi.org/10.1016/j.neuroimage.2020.117465) | 2020/21 | 六范式、七种 ERP；可核对刺激身份、任务规则与响应的混杂。 |  |
+| [NeuralEcho MACS](https://arxiv.org/abs/2612.40432v1) | 2026 | 想象和执行发声/书写的高密度 EEG，分层事件码及三种预处理。 | [数据](https://www.nemar.org/dataset/on008465) |
 | [EEG-DLite](https://arxiv.org/abs/2512.12210) | 2025/26 | 在同一候选池逐来源筛选代表窗口；与随机抽样的差异因任务和指标而变。 |  |
 | [EEGDash](https://arxiv.org/abs/2606.16041) | 2026 | 公开神经生理数据平台；数据来源、标准化与可追溯性。 |  |
 | [Evaluating portable EEG](https://doi.org/10.7717/peerj.20416) | 2026 | 19 人分次使用三种设备采集，NEMAR nm001302；设备比较。 |  |
