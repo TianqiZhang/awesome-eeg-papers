@@ -2,7 +2,7 @@
 
 面向 EEG 基础模型、脑电表征学习和相关评测方法的公开文献清单。涵盖自监督、多模态、通用模型迁移、评测与数据资源。各条目链接到原始论文或作者公开页面；简介只概括公开工作，不构成模型排名。部分工作为预印本，按原文版本及各自评测协议理解。
 
-**更新：2026-12-28 · 103 条文献**
+**更新：2026-12-29 · 104 条文献**
 
 ## 目录
 
@@ -42,7 +42,7 @@
 | [EEG-X](https://arxiv.org/abs/2511.08861) | 2025/26 | 设备无关及噪声鲁棒性；区分真实扰动与模拟扰动。 |  |
 | [CSBrain](https://arxiv.org/abs/2506.23075) | 2025 | 跨尺度时空 token 化和稀疏注意力。 |  |
 | [FoME](https://arxiv.org/abs/2409.12454) | 2024/26 | 混合头皮与颅内 EEG 预训练；分类及预测评测不等于隔离了联训净收益。 |  |
-| [BrainWave](https://arxiv.org/abs/2402.10251) | 2024 | 联合侵入与非侵入电信号；总时长不等于头皮 EEG 时长。 |  |
+| [BrainWave v8](https://arxiv.org/abs/2402.10251v8) / [Brant-2 v1](https://arxiv.org/abs/2402.10251v1) | 2024/26 | 联合侵入与非侵入电信号；总时长不等于头皮 EEG 时长。 |  |
 | [Universal Brain Model (UBM)](https://arxiv.org/abs/2612.34411v1) | 2026 | 五种神经信号共享骨干、直接 RVQ 目标；MEG/iEEG 联合增益显著，EEG 不显著。 | [代码](https://github.com/facebookresearch/universal-brain) |
 | [BrainOmni](https://proceedings.neurips.cc/paper_files/paper/2025/hash/3aef4a18c2646b9d11d9ab4d9bec72c8-Abstract-Conference.html) | 2025 | EEG/MEG 传感器感知的统一 token 化。 |  |
 
@@ -75,6 +75,7 @@
 | [USEA](https://doi.org/10.1016/j.neunet.2026.109544) | 2026/27 | 同一骨干联合有标签语义对齐与无标签信号建模。 |  |
 | [LEGEND](https://papers.miccai.org/miccai-2026/0579-Paper3568.html) | 2026 | 语言指令对齐及潜变量流匹配去噪。 |  |
 | [CLEF](https://arxiv.org/abs/2605.10817v2) | 2026 | 整记录频谱重建、临床语义对齐；核对无 EEG 元数据基线及概念留出。 |  |
+| [Brant-X](https://arxiv.org/abs/2409.00122v1) | 2024 | EEG 与同步 EOG、ECG、EMG 的片段和序列对比对齐。 | [代码](https://github.com/zjunet/Brant-X/) |
 | [PhysioOmni](https://arxiv.org/abs/2504.19596v3) | 2025/26 | 多种生理信号的共享与私有码本、缺模态适配。 | [代码](https://github.com/935963004/PhysioOmni) |
 | [M2S](https://doi.org/10.1609/AAAI.V39I2.32134) | 2025 | 配对无标签预训练与跨模态分类器迁移；被试内影片情绪实验。 |  |
 | [CMCRD](https://arxiv.org/abs/2504.09221) | 2025/26 | 有标签跨模态蒸馏、单模态推理与决策融合对照。 |  |
