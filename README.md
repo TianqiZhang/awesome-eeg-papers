@@ -2,7 +2,7 @@
 
 面向 EEG 基础模型、脑电表征学习和相关评测方法的公开文献清单。涵盖自监督、多模态、通用模型迁移、评测与数据资源。各条目链接到原始论文或作者公开页面；简介只概括公开工作，不构成模型排名。部分工作为预印本，按原文版本及各自评测协议理解。
 
-**更新：2026-12-29 · 104 条文献**
+**更新：2026-12-30 · 104 条文献**
 
 ## 目录
 
@@ -91,7 +91,7 @@
 | [EEG-Arena](https://arxiv.org/abs/2609.32743) | 2026 | 广泛评测；同架构预训练/随机初始化与标注预算对照。 |  |
 | [OmniEEG-Bench](https://arxiv.org/abs/2606.00815) | 2026 | 54 数据集、六任务族、10 个基模；模型规模和语料多样性与排名相关，非受控因果实验。 |  |
 | [EEG-FM-Compass](https://doi.org/10.1093/nsr/nwag466) | 2026 | 综述、LOSO、少样本适配、计算开销及专用模型比较。 |  |
-| [UBM on EEG-FM-Compass](https://arxiv.org/abs/2612.20103) | 2026 | 独立评估 UBM-Base；区分跨被试排名、被试内校准及冻结预训练增量。 |  |
+| [Large-Scale EEG FMs on EEG-FM-Compass (v5)](https://arxiv.org/abs/2612.20103v5) | 2026 | UBM、MIND-EEG、OmniEEG、DenoLEM 的跨被试与少样本评测；冻结、全量微调及专用模型对照。 | [代码](https://github.com/Dingkun0817/EEG-FM-Benchmark) |
 | [EEG-FM-Bench](https://proceedings.mlr.press/v306/xiong26f.html) | 2026 | 系统评测与诊断；读出与训练协议。 |  |
 | [NeuralBench](https://arxiv.org/abs/2605.08495) | 2026 | 跨神经数据任务统一评测；模型比较依赖协议。 |  |
 | [LaBraM at Scale](https://arxiv.org/abs/2611.03165) | 2026 | 扩展模型和数据；数据组成、下游收益饱和及冻结/微调差异。 |  |
