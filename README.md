@@ -2,7 +2,7 @@
 
 面向 EEG 基础模型、脑电表征学习和相关评测方法的公开文献清单。涵盖自监督、多模态、通用模型迁移、评测与数据资源。各条目链接到原始论文或作者公开页面；简介只概括公开工作，不构成模型排名。部分工作为预印本，按原文版本及各自评测协议理解。
 
-**更新：2026-12-30 · 104 条文献**
+**更新：2026-12-31 · 108 条文献**
 
 ## 目录
 
@@ -23,6 +23,7 @@
 | [BIOT](https://proceedings.neurips.cc/paper_files/paper/2023/hash/f6b30f3e2dd9cb53bbf2024402d02295-Abstract.html) | 2023 | 异构生理信号统一建模；跨数据集训练。 |  |
 | [LaBraM](https://arxiv.org/abs/2405.18765) | 2024 | 离散神经频谱 tokenizer 提供掩码预测目标；下游直接接收波形片段。 | [代码](https://github.com/935963004/LaBraM) |
 | [NeuroRVQ](https://arxiv.org/abs/2510.13068) | 2025/26 | 多尺度 RVQ、相位损失及同数据重训对照；独立模态模型。 | [代码](https://github.com/KonstantinosBarmpas/NeuroRVQ) |
+| [NeurIPT](https://doi.org/10.52202/085713-5043) | 2025 | 单点编码、振幅分位遮挡、渐进专家与脑叶池化。 | [项目](https://zzzitaofang.github.io/projects/NeurIPT/) |
 | [CodeBrain](https://arxiv.org/abs/2506.09110) | 2025/26 | 时频双词表与多尺度状态空间骨干。 |  |
 | [EEGPT](https://proceedings.neurips.cc/paper_files/paper/2024/hash/4540d267eeec4e5dbd9dae9448f0b739-Abstract-Conference.html) | 2024 | 掩码潜表征对齐与波形重建；冻结读出含任务适配。 |  |
 | [BrainGPT（旧名 EEGPT）](https://arxiv.org/abs/2410.19779) | 2024/25 | 单电极自回归预训练与监督共享图；区别于 NeurIPS 的 EEGPT。 |  |
@@ -91,6 +92,7 @@
 | [EEG-Arena](https://arxiv.org/abs/2609.32743) | 2026 | 广泛评测；同架构预训练/随机初始化与标注预算对照。 |  |
 | [OmniEEG-Bench](https://arxiv.org/abs/2606.00815) | 2026 | 54 数据集、六任务族、10 个基模；模型规模和语料多样性与排名相关，非受控因果实验。 |  |
 | [EEG-FM-Compass](https://doi.org/10.1093/nsr/nwag466) | 2026 | 综述、LOSO、少样本适配、计算开销及专用模型比较。 |  |
+| [ERP-Benchmark](https://doi.org/10.1109/TBME.2026.3686229) | 2026 | 12个 ERP 数据集的传统特征、监督网络与基础模型比较。 | [代码](https://github.com/DL4mHealth/ERP-Benchmark) |
 | [Large-Scale EEG FMs on EEG-FM-Compass (v5)](https://arxiv.org/abs/2612.20103v5) | 2026 | UBM、MIND-EEG、OmniEEG、DenoLEM 的跨被试与少样本评测；冻结、全量微调及专用模型对照。 | [代码](https://github.com/Dingkun0817/EEG-FM-Benchmark) |
 | [EEG-FM-Bench](https://proceedings.mlr.press/v306/xiong26f.html) | 2026 | 系统评测与诊断；读出与训练协议。 |  |
 | [NeuralBench](https://arxiv.org/abs/2605.08495) | 2026 | 跨神经数据任务统一评测；模型比较依赖协议。 |  |
@@ -104,6 +106,7 @@
 | 论文 / 工作 | 年份 | 简介 | 资源 |
 |---|---|---|---|
 | [Promises & Perils of EEG Foundation Models: On the Role of Pretraining](https://arxiv.org/html/2611.37346v1) | 2026 | 对照随机权重、经典特征、频谱替代信号及监督目标；诊断预训练目标与下游任务错配。 |  |
+| [Beyond Scaling (Chiku)](https://arxiv.org/abs/2612.42653v1) | 2026 | EEG 编码器的目标、训练日程、时空读出、压缩及受控对照。 |  |
 | [An Empirical Comparison of Pretraining Objectives](https://arxiv.org/html/2612.04233v1) | 2026 | 共享 VQ 与骨干的预训练目标实证比较，包含等算力与中间层分析。 |  |
 | [What masking geometry works best for EEG foundation models?](https://arxiv.org/abs/2609.33487v1) | 2026 | 对比 MAE 与 JEPA 的 58 个时空掩码组合；冻结评测揭示几何与比例交互及位置偏置。 | [项目](https://pierregtch.github.io/eeg-fm-masking/) |
 | [SpecBraM](https://arxiv.org/html/2610.07484v1) | 2026 | 固定窄带功率 vs 同架构波形重建；睡眠少标签收益和警觉回归反例。 |  |
@@ -125,6 +128,7 @@
 | 论文 / 工作 | 年份 | 简介 | 资源 |
 |---|---|---|---|
 | [EEG Decoding in Context](https://arxiv.org/html/2611.31171v1) | 2026 | 冻结通用表格预测器、支持集路由；平均 BA 与排名、标签预算须分开。 |  |
+| [ERP-FM](https://arxiv.org/abs/2609.32796v1) | 2026 | 面向 ERP 的掩码波形预训练；单试次/平均输入、patch 长度与语料对照。 | [代码](https://github.com/DL4mHealth/ERP-FM) |
 | [From four electrodes to minutes-ahead forecasts](https://arxiv.org/html/2612.09130v1) | 2026 | 入睡预测竞赛、返回者个体适配和外部数据使用条件。 |  |
 | [LEAD](https://arxiv.org/html/2502.01678v5) | 2025/26 | AD 专用预训练；同架构从头、冻结与微调，被试级评测。 |  |
 | [Visual-evoked BCI / Zhou et al.](https://doi.org/10.34133/cbsystems.0746) | 2026 | 视觉刺激诱发的脑机接口研究。 |  |
