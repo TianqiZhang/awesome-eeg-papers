@@ -2,7 +2,7 @@
 
 面向 EEG 基础模型、脑电表征学习和相关评测方法的公开文献清单。涵盖自监督、多模态、通用模型迁移、评测与数据资源。各条目链接到原始论文或作者公开页面；简介只概括公开工作，不构成模型排名。部分工作为预印本，按原文版本及各自评测协议理解。
 
-**更新：2026-12-31 · 108 条文献**
+**更新：2027-01-01 · 113 条文献**
 
 ## 目录
 
@@ -20,6 +20,7 @@
 | 论文 / 工作 | 年份 | 简介 | 资源 |
 |---|---|---|---|
 | [BENDR](https://arxiv.org/abs/2101.12037) | 2021 | 对比式自监督与 Transformer；观察跨数据集迁移。 |  |
+| [Neuro-GPT](https://arxiv.org/abs/2311.03764v4) | 2023/24 | 因果潜 token 预测；区分 Encoder 与全模型适配。 | [代码](https://github.com/wenhui0206/NeuroGPT) |
 | [BIOT](https://proceedings.neurips.cc/paper_files/paper/2023/hash/f6b30f3e2dd9cb53bbf2024402d02295-Abstract.html) | 2023 | 异构生理信号统一建模；跨数据集训练。 |  |
 | [LaBraM](https://arxiv.org/abs/2405.18765) | 2024 | 离散神经频谱 tokenizer 提供掩码预测目标；下游直接接收波形片段。 | [代码](https://github.com/935963004/LaBraM) |
 | [NeuroRVQ](https://arxiv.org/abs/2510.13068) | 2025/26 | 多尺度 RVQ、相位损失及同数据重训对照；独立模态模型。 | [代码](https://github.com/KonstantinosBarmpas/NeuroRVQ) |
@@ -149,6 +150,10 @@
 | [Managing EEG studies](https://doi.org/10.1111/psyp.14365) | 2023 | 多站点采集组织及分阶段 QC；数据质量相对于目标测量定义。 |  |
 | [Consumer-grade EEG device evaluation](https://doi.org/10.1038/s41598-026-39056-8) | 2026 | 五款干电极设备同人分次比较，区分伪迹检出、alpha 响应与运动前后频谱；剔除/重录需计入。 |  |
 | [In-ear vs forehead EEG](https://doi.org/10.3390/s22041568) | 2022 | 特定幅值阈值、重叠窗和睁闭眼下有效数据差异；非硬件丢包率。 |  |
+| [Comparing line-noise removal algorithms](https://doi.org/10.1016/j.cortex.2026.11.005) | 2026/27 | 七种工频算法比较瞬态保真、残余干扰、局部谱误差及耗时；非基模预训练消融。 | [代码](https://github.com/MakotoMiyakoshi/lineNoiseRemovalPaper) |
+| [xDAWN](https://doi.org/10.1109/TBME.2009.2012869) | 2009 | 刺激锁定响应、重叠去卷积与空间滤波；区分拼写准确率和单试次解码。 |  |
+| [Multiclass BCI by Riemannian Geometry](https://doi.org/10.1109/TBME.2011.2172210) | 2012 | 协方差黎曼距离和切空间分类；运动想象专用基线。 |  |
+| [Environment and Electrode Configuration in P300 Speller](https://doi.org/10.1109/EMBC53108.2024.10782158) | 2024 | 同人实采四种电极配置；跨地点、工频与拼写结果需区分。 | [数据](https://zenodo.org/records/13870023) |
 | [EEGNet](https://pubmed.ncbi.nlm.nih.gov/29932424/) | 2018 | 轻量专用监督基线。 |  |
 | [Euclidean Alignment](https://arxiv.org/abs/1808.05464) | 2019/20 | 协方差对齐，跨被试迁移；注意测试域统计的使用边界。 |  |
 | [EEG Conformer](https://doi.org/10.1109/TNSRE.2022.3230250) | 2023 | 卷积与注意力监督基线。 |  |
