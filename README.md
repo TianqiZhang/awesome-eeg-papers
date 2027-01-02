@@ -2,7 +2,7 @@
 
 面向 EEG 基础模型、脑电表征学习和相关评测方法的公开文献清单。涵盖自监督、多模态、通用模型迁移、评测与数据资源。各条目链接到原始论文或作者公开页面；简介只概括公开工作，不构成模型排名。部分工作为预印本，按原文版本及各自评测协议理解。
 
-**更新：2027-01-01 · 113 条文献**
+**更新：2027-01-02 · 117 条文献**
 
 ## 目录
 
@@ -41,7 +41,7 @@
 | [LUNA](https://arxiv.org/abs/2510.22257v1) | 2025 | 学习查询聚合不同导联，时间主干与导联数解耦。 | [代码](https://github.com/pulp-bio/biofoundation) |
 | [Uni-NTFM](https://arxiv.org/abs/2509.24222v2) | 2025/26 | 时频表征、拓扑编码与混合专家模型。 | [ICLR 2026](https://proceedings.iclr.cc/paper_files/paper/2026/hash/b16e55ac49f93d33a4b87747d5121b64-Abstract-Conference.html) |
 | [DeeperBrain](https://arxiv.org/abs/2601.06134) | 2026 | 体积传导先验与振荡/指数时基；其 NSP 指神经动力学统计预测，与 Neural State Prediction 不同。 |  |
-| [EEG-X](https://arxiv.org/abs/2511.08861) | 2025/26 | 设备无关及噪声鲁棒性；区分真实扰动与模拟扰动。 |  |
+| [EEG-X v2](https://arxiv.org/abs/2511.08861v2) / [v1](https://arxiv.org/abs/2511.08861v1) | 2025/26 | v2 rASR 清洗目标、DiCT 多尺度特征损失与位置编码。 | [代码](https://github.com/Emotiv/EEG-X) |
 | [CSBrain](https://arxiv.org/abs/2506.23075) | 2025 | 跨尺度时空 token 化和稀疏注意力。 |  |
 | [FoME](https://arxiv.org/abs/2409.12454) | 2024/26 | 混合头皮与颅内 EEG 预训练；分类及预测评测不等于隔离了联训净收益。 |  |
 | [BrainWave v8](https://arxiv.org/abs/2402.10251v8) / [Brant-2 v1](https://arxiv.org/abs/2402.10251v1) | 2024/26 | 联合侵入与非侵入电信号；总时长不等于头皮 EEG 时长。 |  |
@@ -152,6 +152,10 @@
 | [In-ear vs forehead EEG](https://doi.org/10.3390/s22041568) | 2022 | 特定幅值阈值、重叠窗和睁闭眼下有效数据差异；非硬件丢包率。 |  |
 | [Comparing line-noise removal algorithms](https://doi.org/10.1016/j.cortex.2026.11.005) | 2026/27 | 七种工频算法比较瞬态保真、残余干扰、局部谱误差及耗时；非基模预训练消融。 | [代码](https://github.com/MakotoMiyakoshi/lineNoiseRemovalPaper) |
 | [xDAWN](https://doi.org/10.1109/TBME.2009.2012869) | 2009 | 刺激锁定响应、重叠去卷积与空间滤波；区分拼写准确率和单试次解码。 |  |
+| [High-pass filtering artifacts](https://doi.org/10.1016/j.jneumeth.2021.109080) | 2021 | 零相位高通及去趋势造成时间泛化伪迹；遮当前事件拟合是离线对照。 | [数据/代码](https://osf.io/t9rkz/) |
+| [FBCSP](https://doi.org/10.3389/fnins.2012.00039) | 2012 | 频段滤波、监督 CSP、互信息筛选；同人跨会话经典 MI 基线。 |  |
+| [FBCCA](https://doi.org/10.1088/1741-2560/12/4/046008) | 2015 | SSVEP 的已知频率参考与谐波子带组合。 |  |
+| [TRCA](https://doi.org/10.1109/TBME.2017.2694818) | 2017/18 | 重复试次协方差优化与目标模板；个体有标签 SSVEP 适配。 | [代码](https://github.com/mnakanishi/TRCA-SSVEP) |
 | [Multiclass BCI by Riemannian Geometry](https://doi.org/10.1109/TBME.2011.2172210) | 2012 | 协方差黎曼距离和切空间分类；运动想象专用基线。 |  |
 | [Environment and Electrode Configuration in P300 Speller](https://doi.org/10.1109/EMBC53108.2024.10782158) | 2024 | 同人实采四种电极配置；跨地点、工频与拼写结果需区分。 | [数据](https://zenodo.org/records/13870023) |
 | [EEGNet](https://pubmed.ncbi.nlm.nih.gov/29932424/) | 2018 | 轻量专用监督基线。 |  |
